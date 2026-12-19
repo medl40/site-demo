@@ -2,6 +2,7 @@ import { useRef } from "react";
 import { motion, useMotionValue, useSpring, useTransform, useScroll, useMotionTemplate } from "framer-motion";
 import { ArrowDownRight, ArrowUpRight } from "lucide-react";
 import { useLang, scrollToId } from "@/lib/lang";
+import { publicAsset } from "@/lib/utils";
 import { MaskLines } from "@/components/Reveal";
 
 const EASE = [0.16, 1, 0.3, 1];
@@ -28,7 +29,7 @@ const TiltFrame = ({ caption }) => {
         transition={{ duration: 1.4, delay: 0.5, ease: EASE }}
         data-testid="hero-tilt-frame"
         className="relative aspect-[4/5] w-full overflow-hidden bg-zinc-900 sm:aspect-[5/6]">
-        <motion.img src="/img/MIT1480x922.jpg" alt={caption} initial={{ scale: 1.25 }} animate={{ scale: 1.08 }}
+        <motion.img src={publicAsset("/img/MIT1480x922.jpg")} alt={caption} initial={{ scale: 1.25 }} animate={{ scale: 1.08 }}
           transition={{ duration: 2.2, delay: 0.5, ease: EASE }}
           className="absolute inset-0 h-full w-full object-cover object-[30%_center] grayscale-[35%]" />
         <div className="absolute inset-0 bg-gradient-to-t from-[#07080a] via-transparent to-transparent" />
@@ -52,7 +53,7 @@ export const Hero = () => {
   return (
     <section ref={ref} id="top" data-testid="hero-section" className="relative min-h-[100svh] overflow-hidden pt-[72px]">
       <motion.div style={{ y: yBg }} className="absolute inset-0 -z-10">
-        <img src="/img/CONTROL-ROOM.jpg" alt="" className="h-full w-full object-cover opacity-[0.12] grayscale" />
+        <img src={publicAsset("/img/CONTROL-ROOM.jpg")} alt="" className="h-full w-full object-cover opacity-[0.12] grayscale" />
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_70%_40%,rgba(225,29,42,0.18),transparent_55%)]" />
         <div className="absolute inset-0 grid-lines" />
       </motion.div>

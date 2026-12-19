@@ -1,19 +1,20 @@
 import { motion } from "framer-motion";
 import { Radio, HeartPulse, Users, Vault, ScanSearch, Car, CarFront, ShieldHalf, MapPin, Cctv } from "lucide-react";
 import { useLang } from "@/lib/lang";
+import { publicAsset } from "@/lib/utils";
 import { MaskLines, Eyebrow } from "@/components/Reveal";
 
 const CARDS = [
-  { id: "command-room", icon: Radio, img: "/img/CONTROL-ROOM.jpg", span: "md:col-span-2 lg:col-span-7 lg:row-span-2", tall: true },
-  { id: "medevac", icon: HeartPulse, img: "/img/MEDEVAC-MSS.jpg", span: "lg:col-span-5" },
-  { id: "intervention", icon: Users, img: "/img/MIT1480x922.jpg", span: "lg:col-span-5" },
+  { id: "command-room", icon: Radio, img: publicAsset("/img/CONTROL-ROOM.jpg"), span: "md:col-span-2 lg:col-span-7 lg:row-span-2", tall: true },
+  { id: "medevac", icon: HeartPulse, img: publicAsset("/img/MEDEVAC-MSS.jpg"), span: "lg:col-span-5" },
+  { id: "intervention", icon: Users, img: publicAsset("/img/MIT1480x922.jpg"), span: "lg:col-span-5" },
   { id: "cash-in-transit", icon: Vault, span: "lg:col-span-4" },
   { id: "risk-assessment", icon: ScanSearch, span: "lg:col-span-4" },
-  { id: "vip-protection", icon: Car, img: "/img/convoy.jpg", span: "lg:col-span-4" },
-  { id: "drivers", icon: CarFront, img: "/img/agent.jpg", span: "lg:col-span-3" },
+  { id: "vip-protection", icon: Car, img: publicAsset("/img/convoy.jpg"), span: "lg:col-span-4" },
+  { id: "drivers", icon: CarFront, img: publicAsset("/img/agent.jpg"), span: "lg:col-span-3" },
   { id: "anti-blast", icon: ShieldHalf, span: "lg:col-span-3" },
   { id: "geolocation", icon: MapPin, span: "lg:col-span-3" },
-  { id: "surveillance", icon: Cctv, img: "/img/cctv.jpg", span: "md:col-span-2 lg:col-span-3" },
+  { id: "surveillance", icon: Cctv, img: publicAsset("/img/cctv.jpg"), span: "md:col-span-2 lg:col-span-3" },
 ];
 
 const Card = ({ c, item, i }) => {

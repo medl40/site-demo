@@ -1,6 +1,7 @@
 import { useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { useLang } from "@/lib/lang";
+import { publicAsset } from "@/lib/utils";
 import { MaskLines, FadeUp, Eyebrow } from "@/components/Reveal";
 
 const IDS = ["experience", "professionals", "support", "one-stop"];
@@ -15,7 +16,7 @@ export const WhyUs = () => {
       <div className="grid grid-cols-1 gap-14 lg:grid-cols-12">
         <div className="lg:col-span-5">
           <figure className="relative aspect-[4/5] overflow-hidden" style={{ clipPath: "polygon(0 0, 100% 0, 100% 88%, 82% 100%, 0 100%)" }}>
-            <motion.img style={{ y, scale: 1.25 }} src="/img/MEDEVAC-MSS.jpg" alt={t.why.caption} className="absolute inset-0 h-full w-full object-cover" />
+            <motion.img style={{ y, scale: 1.25 }} src={publicAsset("/img/MEDEVAC-MSS.jpg")} alt={t.why.caption} className="absolute inset-0 h-full w-full object-cover" />
             <div className="absolute inset-0 bg-gradient-to-t from-[#07080a]/90 to-transparent" />
             <figcaption className="absolute bottom-6 start-6 font-mono text-[11px] uppercase tracking-widest text-zinc-200">{t.why.caption}</figcaption>
           </figure>

@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import { useLang, scrollToId } from "@/lib/lang";
+import { publicAsset } from "@/lib/utils";
 
 const LINKS = ["about", "services", "territories", "why", "contact"];
 const LANGS = ["fr", "en", "ar"];
@@ -38,7 +39,7 @@ export const Nav = () => {
       className={`fixed inset-x-0 top-0 z-50 transition-[background-color,border-color] duration-500 border-b ${scrolled || open ? "bg-[#07080a]/80 backdrop-blur-xl border-white/10" : "border-transparent"}`}>
       <div className="mx-auto flex h-[72px] max-w-[1440px] items-center justify-between px-5 md:px-10">
         <button data-testid="brand-logo" onClick={() => window.__lenis ? window.__lenis.scrollTo(0) : window.scrollTo(0, 0)} className="flex items-center gap-3">
-          <img src="/img/mss-logo200_232.png" alt="MSS Security" className="h-9 w-auto" />
+          <img src={publicAsset("/img/mss-logo200_232.png")} alt="MSS Security" className="h-9 w-auto" />
           <span className="hidden font-display text-xl font-extrabold uppercase tracking-wide sm:inline">MSS<span className="text-[var(--red)]">.</span>Security</span>
         </button>
         <nav className="hidden items-center gap-8 lg:flex">

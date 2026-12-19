@@ -1,5 +1,6 @@
 import { ArrowUp } from "lucide-react";
 import { useLang } from "@/lib/lang";
+import { publicAsset } from "@/lib/utils";
 
 export const Footer = () => {
   const { t } = useLang();
@@ -9,7 +10,7 @@ export const Footer = () => {
       <div className="mx-auto max-w-[1440px] px-5 pt-20 md:px-10">
         <div className="flex flex-wrap items-start justify-between gap-8">
           <div className="flex items-center gap-4" data-testid="footer-logo-brand">
-            <img src="/img/mss-logo200_232.png" alt="MSS Security" className="h-14 w-auto" />
+            <img src={publicAsset("/img/mss-logo200_232.png")} alt="MSS Security" className="h-14 w-auto" />
             <div>
               <p className="font-display text-2xl font-extrabold uppercase">MSS Security</p>
               <p className="text-sm text-zinc-400">{t.footer.tagline}</p>
