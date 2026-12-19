@@ -33,7 +33,7 @@ jobs:
         working-directory: frontend
         run: yarn build
         env:
-          PUBLIC_URL: /mss-security-site
+          PUBLIC_URL: /site-demo
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
